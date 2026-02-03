@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Air Quality Monitoring</title>
+  <link rel="stylesheet" href="airquality.css">
+</head>
+<body>
+    <div id="outer-box">
+        <span id="heading"> Air Quality Monitoring </span>
+
+        <div class="ValueBarContainer">
+            <span class="sensornames">MQ3 Sensor</span>
+            <div class="ValueBar">
+                <div class="fill" id="gas-sensor-fill">
+
+                </div>
+            </div>
+            <span id="ActualValuesGas">--</span>
+        </div>
+        <div class="ValueBarContainer">
+            <span class="sensornames">DHT11</span>
+            <div class="ValueBar">
+                <div class="fill" id="temp-sensor-fill">
+
+                </div>
+            </div>
+             <span id="ActualValuesTemp">-- °C</span>
+        </div>
+    </div>
+    <script src="airquality.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+body{
+    margin: 0;
+    width: 100%;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(226, 221, 221);
+}
+#outer-box{
+    margin-top: 150px;
+    width: 600px;
+    height: 330px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2),
+                0 6px 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#heading{
+    font-size: 22px;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
+    background-color: black;
+    color: white;
+    box-sizing: border-box;
+    border-radius: 10px 10px 0 0;
+}
+.ValueBarContainer{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+.ValueBarContainer .sensornames{
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-size: 20px;
+    font-style: italic;
+}
+.ValueBar{
+    height: 30px;
+    width: 80%;
+    background: linear-gradient(45deg,rgb(222, 222, 233),rgb(211, 205, 205));
+    border: 1px solid rgb(192, 185, 185);
+    border-radius: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+.fill{
+    height: 100%;
+    border-radius: 20px 0 0 20px;
+    transition: width 0.3s ease;
+}
+#gas-sensor-fill {
+    width: 0;
+    background-color: #ff9800;
+}
+
+#temp-sensor-fill {
+    width: 0;
+    background-color: #4caf50;
+}
