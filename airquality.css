@@ -4,7 +4,7 @@ body{
     height: 700px;
     display: flex;
     justify-content: center;
-    background-color: rgb(226, 221, 221);
+    background-color: rgb(210, 75, 75);
 }
 #outer-box{
     margin-top: 150px;
